@@ -7,6 +7,8 @@
 
 <p align="center"><b>Open-source rails for diaspora bonds on Stellar.</b></p>
 
+<p align="center"><a href="https://kinbond-frontend.vercel.app">Live investor portal (testnet)</a></p>
+
 Countries, cities and cooperatives raise money from their emigrants by
 selling them bonds. Israel has done it since 1951, India in 1998 and 2000,
 and Nigeria in 2017. The hard parts are knowing that every holder is
