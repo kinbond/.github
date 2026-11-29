@@ -1,0 +1,22 @@
+name: Bug report
+description: Something behaves differently from what the docs say
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: Commands, a failing test, or testnet transaction hashes.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
