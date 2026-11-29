@@ -20,7 +20,7 @@ closed register.
 |---|---|
 | [kinbond-contracts](https://github.com/kinbond/kinbond-contracts) | Soroban coupon distributor: one Merkle root per coupon period, claims, compliance holds, sweep |
 | [kinbond-backend](https://github.com/kinbond/kinbond-backend) | SEP-8 approval server, investor register, and the closed-register coupon snapshot |
-| kinbond-frontend | Investor portal (planned) |
+| [kinbond-frontend](https://github.com/kinbond/kinbond-frontend) | Investor portal: live register, transfers checked before signing, coupon claims with Freighter |
 
 Everything runs end to end on Stellar testnet. That includes the two ways
 of skipping the approval server, a plain payment and a direct Soroban
