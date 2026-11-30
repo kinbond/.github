@@ -26,8 +26,7 @@ We aim to acknowledge reports within 3 days.
 
 ## Known limitations
 
-- The onboarding action (`POST /onboard`) is not authenticated: anyone can
-  submit onboarding data for any account. It can only create a `pending`
-  record for an account that has none. It never approves an investor and
-  never changes an existing record. Authenticating it with SEP-10 is on the
-  backend roadmap.
+- SEP-10 doesn't yet support muxed accounts, memos or `client_domain`, so
+  custodial and shared accounts can't onboard.
+- The demo's investor register is a free Render Postgres that expires on
+  2026-12-30 unless it's upgraded or moved.
