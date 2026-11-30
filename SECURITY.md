@@ -20,6 +20,9 @@ We aim to acknowledge reports within 3 days.
   period was funded with, or replay a proof across periods or deployments
   (kinbond-contracts).
 - Ways to move the bond without the issuer's co-signature.
+- Any way to reach the backend's `/admin` API without the admin token, to
+  change the investor register without the matching on-chain change, or to
+  edit or delete the register's audit log.
 
 ## Known limitations
 
